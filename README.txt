@@ -1,12 +1,12 @@
-Creative Portfolio / HTML・CSS
+Memmy's Portfolio / HTML・CSS
 
 ■ 表示方法
 1. ZIPを展開
-2. 展開した creative_portfolio フォルダーを VS Code で開く
+2. 展開した Memmy's_portfolio フォルダーを VS Code で開く
 3. index.html を Chrome で開く
 
 ■ ファイル構成
-creative_portfolio/
+Memmy’ｓ_portfolio/
   index.html
   css/
     style.css
